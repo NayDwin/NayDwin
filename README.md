@@ -1,6 +1,6 @@
 # Hi, I'm Naung 👋
 
-**AI-Assisted Product Builder** · Senior Associate — Student Admission and Affairs Officer at Spring Institute of FinTech (SIF)
+**AI-Assisted Product Builder**
 
 📍 Chiang Mai, Thailand · 🇲🇲 From Myanmar
 
@@ -9,10 +9,10 @@ I build web apps with AI that people actually use — directing AI tools end-to-
 ## 🚀 What I'm building
 
 - **Kids Learning Platform (Lingualings)** — learning platform for ages 4–12, English + Myanmar, live in production
-- **YLP Attendance Web App** — attendance system in active use for the SDG Young Leadership Program
+- **YLP Attendance Web App** — attendance system in active use for a youth leadership program
 - **Phoenix Studio** — AI video-editing studio app on Mac, built and iterated with AI
 - **Phoenix Insight** — Facebook content brand: daily news + documentary-style reels
-- **SIFAN Ambassador Program** — leading a 20-person student ambassador program at SIF
+- **Student Ambassador Program** — leading a 20-person student ambassador program
 
 ## 🛠 Skills
 
