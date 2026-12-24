@@ -1,8 +1,6 @@
-# Hi, I'm Naung 👋
+# Hi, I'm Nay Dwin 👋
 
 **AI-Assisted Product Builder**
-
-📍 Chiang Mai, Thailand · 🇲🇲 From Myanmar
 
 I build web apps with AI that people actually use — directing AI tools end-to-end: idea → build → QC → ship. I also run content brands and an AI studio workflow.
 
